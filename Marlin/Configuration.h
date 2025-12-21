@@ -3613,7 +3613,7 @@
   #define RUNOUT_TUNE_ITEM     // Allows enable/disable the run out filament sensor while printing
   #define PLR_TUNE_ITEM        // Allows enable/disable the power lost recovery while printing
   //#define JD_TUNE_ITEM         // Enable only if Juntion Deviation is enabled
-  //#define ADVK_TUNE_ITEM       // Enable only if Linear Advance is enabled
+  #define ADVK_TUNE_ITEM       // Enable only if Linear Advance is enabled
   //#define MEDIASORT_MENU_ITEM  // Allows enable/disable file list sorting
   #define SHOW_SPEED_IND       // Show the axes speed in mm/s intermittently with the speed percentage
   //#define NO_BLINK_IND         // Disables dashboard icon background blink indicator
