@@ -2036,7 +2036,7 @@
  * RAMPS-based boards use SERVO3_PIN for the first runout sensor.
  * For other boards you may need to define FIL_RUNOUT_PIN, FIL_RUNOUT2_PIN, etc.
  */
-#define FILAMENT_RUNOUT_SENSOR  // MRiscoC Enabled runout sensor support
+//#define FILAMENT_RUNOUT_SENSOR  // MRiscoC Enabled runout sensor support
 #if ENABLED(FILAMENT_RUNOUT_SENSOR)
   #define FIL_RUNOUT_ENABLED_DEFAULT false // Enable the sensor on startup. Override with M412 followed by M500.
   #define NUM_RUNOUT_SENSORS   1          // Number of sensors, up to one per extruder. Define a FIL_RUNOUT#_PIN for each.
@@ -3610,7 +3610,7 @@
   //#define PREVIEW_MENU_ITEM    // Allows enable/disable Thumbnail preview via menu and C250
   #define SHOW_REAL_POS        // Display the real axes position in cartesian printers
   //#define ACTIVATE_MESH_ITEM   // Allows temporary enabling of mesh leveling
-  #define RUNOUT_TUNE_ITEM     // Allows enable/disable the run out filament sensor while printing
+  //#define RUNOUT_TUNE_ITEM     // Allows enable/disable the run out filament sensor while printing
   //#define PLR_TUNE_ITEM        // Allows enable/disable the power lost recovery while printing
   //#define JD_TUNE_ITEM         // Enable only if Juntion Deviation is enabled
   #define ADVK_TUNE_ITEM       // Enable only if Linear Advance is enabled
